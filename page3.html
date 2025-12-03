@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Client Details - FitCRM</title>
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body id="clientDetail">
+        <div class="nav-header">
+            <a href="index.html" class="nav-link">Add Client</a>
+            <a href="page2.html" class="nav-link">Client List</a>
+        </div>
+
+        <div class="detail-container">
+            <h1>Client Details</h1>
+            
+            <div class="client-info-section">
+                <h2>Personal Information</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <label>Name:</label>
+                        <span id="clientName">-</span>
+                    </div>
+                    <div class="info-item">
+                        <label>Email:</label>
+                        <span id="clientEmail">-</span>
+                    </div>
+                    <div class="info-item">
+                        <label>Phone:</label>
+                        <span id="clientPhone">-</span>
+                    </div>
+                    <div class="info-item">
+                        <label>Fitness Goal:</label>
+                        <span id="clientGoal">-</span>
+                    </div>
+                    <div class="info-item">
+                        <label>Membership Start Date:</label>
+                        <span id="clientStartDate">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="client-info-section">
+                <h2>Training History</h2>
+                <ul id="trainingHistory">
+                    <li>Loading...</li>
+                </ul>
+            </div>
+
+            <div class="client-info-section">
+                <h2>Exercises for Next Session</h2>
+                <p class="section-description">Here are 5 suggested exercises from our workout database:</p>
+                <ul id="exercisesList">
+                    <li>Loading exercises...</li>
+                </ul>
+            </div>
+
+            <div class="action-buttons">
+                <button onclick="window.location.href='page2.html'" class="back-btn">Back to Client List</button>
+            </div>
+        </div>
+
+        <script src="js/main.js"></script>
+    </body>
+</html>
